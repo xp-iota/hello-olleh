@@ -23,6 +23,8 @@ deepseek-ai/deepseek-harness.git dsh-v0.2.2-rc.3
 earendil-works/pi.git v1.1.0
 # https://github.com/openclaw/openclaw/tree/v2026.10.2
 openclaw/openclaw.git v2026.10.2
+# https://github.com/microsoft/FreeHand/tree/v0.1.3
+microsoft/FreeHand.git v0.1.3
 '
 
 script_dir=$(cd "$(dirname "$0")" && pwd)

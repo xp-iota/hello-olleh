@@ -19,6 +19,7 @@
 | [openclaw](https://github.com/openclaw/openclaw) | v2026.10.2 | TypeScript + Rust | 开源个人 AI 助理网关：单 Gateway 控制面 + 20+ 消息通道，模型/harness/通道皆插件 |
 | [cordis](sources/cordis) | 4.0.0-rc.13 | TypeScript | Fiber + Service 元框架，可逆插件组合 |
 | [deepseek-harness](sources/deepseek-harness) | 0.2.2-rc.3 | TypeScript / React | 基于 Cordis 的插件化 Agent Harness |
+| [FreeHand](sources/FreeHand) | v0.1.3 | Python（stdlib-only runtime） | "把决定权交给模型"的最小 harness：~200 词运行时描述 + 单一 `bash` 工具 + 模型自管上下文 |
 
 ![](docs/assets/hello-harness.png)
 
@@ -35,7 +36,7 @@
 | 路径 | 用途 |
 |:-----|:-----|
 | `sources/` | 上游源码快照目录 |
-| `sources/claude-code/`, `sources/codex/`, `sources/gemini-cli/`, `sources/opencode/`, `sources/hermes-agent/`, `sources/nanobot/`, `sources/cordis/`, `sources/deepseek-harness/`, `sources/pi/`, `sources/openclaw/` | 各项目源码，分析输入 |
+| `sources/claude-code/`, `sources/codex/`, `sources/gemini-cli/`, `sources/opencode/`, `sources/hermes-agent/`, `sources/nanobot/`, `sources/cordis/`, `sources/deepseek-harness/`, `sources/pi/`, `sources/openclaw/`, `sources/FreeHand/` | 各项目源码，分析输入 |
 | `docs/` | 分析输出目录 |
 | `docs/hello-claude-code/`, `docs/hello-codex/`, `docs/hello-gemini-cli/`, `docs/hello-opencode/`, `docs/hello-nanobot/`, `docs/hello-cordis/`, `docs/hello-dsh/`, `docs/hello-pi/`, `docs/hello-openclaw/` | 按主题拆分的 Markdown 分析文档 |
 | `docs/hello-harness/` | Harness Engineering 框架分析 |
@@ -43,6 +44,7 @@
 | `dsh-lab/` | DeepSeek Harness / Cordis 的示例集：`examples/` 下 22 个完全独立的一文一工程示例（装在真实发布的 `@deepseek-ai/*` npm 包上，`0.2.2-rc.5`），pnpm 安装 + Node（tsx）/Bun 双运行时 |
 | `iota-example/` | 与 DSH 同编号的 Python 对照教材：12 个模块、41 个可跑阶段，共享运行器输出阶段清单、真实内核证据与结构性边界 |
 | `docs/03-streaming-agent-resilience.md` | 六个源码快照的流式 Agent 韧性横向分析（表头区分「分析基线」与「当前快照」） |
+| `docs/04-freehand-pi-dsh-comparison.md` | FreeHand · pi · DeepSeek Harness 三种 harness 哲学的横向对比（含 pi-mono 压缩血缘与 `llm-pi-ai` 复用链） |
 | `scripts/check_doc_refs.ps1` | 校验 Markdown 中的 `path:line` 源码锚点是否能解析到本地快照 |
 | `scripts/check_markdown_links.ps1` | 校验 README 与 docs 中的本地 Markdown 链接是否存在 |
 | `scripts/check_doc_links.py` | 校验全仓 Markdown 的本地链接与 DSH 文档的 `§ N.M` 章节引用（跨平台，跳过代码围栏） |
