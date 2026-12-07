@@ -6,7 +6,7 @@ same semantic slots. The source Markdown remains the authority; generated deck,
 audio and media live under each project's gitignored dist/ directory.
 
 Scope: the **iota side** only. The DSH-side course used to live in `dsh-example/lessons/`,
-but that project was retired; its successor `dsh-lab/` ships module READMEs rather than
+but that project was retired; its successor `dsh-lab/` (also since removed from the tree) shipped module READMEs rather than
 seven-slot lessons, and the DSH course deck/media is produced by `dsh-workshop/` (its own
 lusine pipeline, see `dsh-workshop/MAINTENANCE.md`).
 """

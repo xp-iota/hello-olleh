@@ -415,4 +415,4 @@ title: "关键调用链速查"
 
 ---
 
-**上一篇** ← [10 测试与工程实践](10-testing-and-engineering.md) ｜ **返回** → [索引](README.md) ｜ **动手** → [配套工程 dsh-lab](../../dsh-lab/README.md)
+**上一篇** ← [10 测试与工程实践](10-testing-and-engineering.md) ｜ **返回** → [索引](README.md) ｜ **动手** → 配套工程 dsh-lab

@@ -64,7 +64,7 @@ const toolCalls = events.filter((event) => event.type === 'tool/call').length
 ```
 
 不需要模型时，示例脚本可以直接调工具：各示例 `src/tools.ts`（如
-[`dsh-tool-pipeline-demo/src/tools.ts`](../../../dsh-lab/examples/08-dsh-tool-pipeline-demo/src/tools.ts)）的 `callTool()` 把
+`dsh-tool-pipeline-demo/src/tools.ts`）的 `callTool()` 把
 `ctx.tools.execute()` 的返回压成一行可打印的文本，绕开模型也照样能验工具本身。
 
 ## 错误处理
@@ -85,6 +85,6 @@ const toolCalls = events.filter((event) => event.type === 'tool/call').length
 
 - [推理服务可替换](03-provider-swap.md)
 - [能力缝的三角色](02-capability-seam.md)
-- 可运行示例：[08-dsh-tool-pipeline-demo](../../../dsh-lab/examples/08-dsh-tool-pipeline-demo/README.md)
+- 可运行示例：`08-dsh-tool-pipeline-demo`
 
 上一层：[Concepts](index.md)。

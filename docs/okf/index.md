@@ -1,29 +1,32 @@
 ---
 type: Bundle Index
-title: "dsh-lab 知识包"
-description: 用 OKF v0.2 记录 DeepSeek Harness 配套工程 dsh-lab 里可复用的结论，附 graphify 结构证据与 archify 图。
-tags: [okf, dsh, dsh-lab]
-status: stable
+title: "dsh-lab 知识包（历史）"
+description: 用 OKF v0.2 记录 DeepSeek Harness 配套工程 dsh-lab 里可复用的结论，附 graphify 结构证据与 archify 图。dsh-lab 已于 2026-12-07 移出本仓库，本包转为历史记录。
+tags: [okf, dsh, dsh-lab, historical]
+status: deprecated
+stale_after: 2026-12-07
 generated: { by: mcode/minimax-m3.1-flash, at: 2026-10-23T10:00:00Z }
 ---
-# dsh-lab 知识包
+# dsh-lab 知识包（历史）
+
+> ⚠️ **2026-12-07：本包的证据来源 `dsh-lab/` 已移出本仓库**（提交 `282777f`，可从 git 历史恢复）。概念条目的结论仍可作为 DSH 源码分析的参考，但其中的路径与复现命令需要先恢复 `dsh-lab/` 才能执行；`status` 已置为 `deprecated`。
 
 本目录是一个 [OKF v0.2](../../tools/okf/SPEC-v0.2.md) bundle，记录 `dsh-lab/`
 的服务装配、扩展接口和工具调用流程。
 
-`dsh-lab/` 是本仓库的配套可运行工程，基于已发布的 `@deepseek-ai/*` 0.2.2-rc.3，
+`dsh-lab/` 曾是本仓库的配套可运行工程，基于已发布的 `@deepseek-ai/*` 0.2.2-rc.3，
 `examples/` 下含 21 个完全独立的一文一工程示例（cordis 6 + dsh 15），
 支持 Node.js 与 Bun 双运行时。
 本包 2026-09 的初版针对的是它的前身 `dsh-example/`，该目录已随提交 `40dfeb4`
 删除；2026-10-23 整包迁移到 `dsh-lab/`；2026-11-17 dsh-lab 重构为独立示例集，
-旧 M01–M12 模块体系退役，见 [log.md](log.md)。
+旧 M01–M12 模块体系退役；2026-12-07 dsh-lab 整体移出本仓库，见 [log.md](log.md)。
 
 它与仓库其他文档的分工：
 
 | 位置 | 回答的问题 | 形态 |
 |:-----|:-----------|:-----|
 | [`docs/hello-dsh/`](../hello-dsh/README.md) | 源码怎么实现、在哪一行 | 按章节编排的长文 |
-| [`dsh-lab/`](../../dsh-lab/README.md) | 怎么亲手跑一遍 | 可执行示例 |
+| `dsh-lab/`（已移出） | 怎么亲手跑一遍 | 可执行示例 |
 | 本目录 | 结论是什么、凭什么这么说、什么时候会过期 | 带 provenance 的概念条目 |
 
 ## Concepts

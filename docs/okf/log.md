@@ -6,6 +6,16 @@ tags: [okf, dsh-lab]
 ---
 # dsh-lab 知识包更新历史
 
+## 2026-12-07
+
+`dsh-lab/` 随提交 `282777f` 整体移出本仓库。本包转为历史记录：
+
+- bundle `status` 置为 `deprecated`，`stale_after: 2026-12-07`，标题与描述标注「历史」；
+  概念条目与 reference 正文保留，作为 DSH 源码分析的参考与 provenance 记录。
+- 文档集中所有指向 `dsh-lab/` 的 Markdown 链接改为纯文本或代码路径（`docs/hello-dsh/`、
+  `docs/hello-cordis/`、本包），仓库链接门禁恢复 0 断链；路径与复现命令需先恢复
+  `dsh-lab/` 才能执行。
+
 ## 2026-11-17
 
 dsh-lab 重构为「一文一工程」：旧 M01–M12 模块体系（60 阶段 + 共享 boot 树）退役，

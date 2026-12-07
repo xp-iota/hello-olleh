@@ -6,7 +6,8 @@
 ⚠️ **本脚本不再可用，请勿运行。** 它的插入目标是初版的中文篇名
 （`03-能力缝与服务全景.md` 等），而文档集早已重命名为 `03-capability-seams-and-services.md`；
 它写入的示例块也指向已删除的 `dsh-example/`。当前的 📐 块是在
-`docs/hello-dsh/` 各篇里**手工维护**的，指向继任工程 `dsh-lab/`。
+`docs/hello-dsh/` 各篇里**手工维护**的，指向继任工程 `dsh-lab/`——后者也已于
+2026-12-07 移出本仓库。
 保留本文件只为记录历史做法；它不匹配任何现有文件名，跑起来只会逐条打印 "no section"。
 """
 import os, re, sys
@@ -24,7 +25,7 @@ LEGACY_DOCS = [
 DOCS = 'docs/hello-dsh'
 if not any(os.path.exists(os.path.join(DOCS, name)) for name in LEGACY_DOCS):
     print('retired: 这一版文档集没有本脚本能插入的初版篇名，不做任何改动。')
-    print('当前的 📐 配套可跑示例块在 docs/hello-dsh/ 各篇里手工维护，指向 dsh-lab/。')
+    print('当前的 📐 配套示例块在 docs/hello-dsh/ 各篇里手工维护（dsh-lab/ 已于 2026-12-07 移出）。')
     raise SystemExit(0)
 
 EX = '../../dsh-example'

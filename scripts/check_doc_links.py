@@ -28,10 +28,9 @@ def strip_fences(text):
 
 
 TARGETS = []
-# 扫描范围：`dsh-example/**` 已经在提交 40dfeb4（以 dsh-lab 取代 dsh-example）里
-# 随目录一起消失，这条 glob 现在匹配不到任何文件。留着无害，但真正该被覆盖的是
-# 仓库里**还活着**的两个主力工程：dsh-lab/ 与 dsh-web/ —— 它们此前完全没有链接
-# 门禁覆盖（新增文档里的死链不会被报出来）。
+# 扫描范围：`dsh-example/**`、`iota-example/**`、`dsh-lab/**`、`dsh-web/**` 四条 glob
+# 对应的目录都已不在本仓库（dsh-lab 于 2026-12-07 随提交 282777f 移除），目前匹配不到
+# 文件；保留它们是幂等的——目录若从 git 历史恢复，链接门禁会自动重新覆盖。
 for pattern in (
     'README.md',
     'docs/**/*.md',
